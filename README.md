@@ -37,10 +37,12 @@ published result actually reproduces.
 | **[drl-network-anomaly-detection](https://github.com/Ahmed-Ashraf-Awan/drl-network-anomaly-detection)** | Reproduction of a 2024 IEEE deep-RL intrusion-detection framework, plus the three models it is benchmarked against, on NSL-KDD, UNSW-NB15 and AWID. 88 logged runs, 67 numbered decisions, and an evaluation-methodology audit that found the reported gains do not survive multi-seed replication. |
 | **[windows-laptop-diagnostics](https://github.com/Ahmed-Ashraf-Awan/windows-laptop-diagnostics)** | Two PowerShell scripts: a read-only system diagnostic, and a remediation script that takes a restore point and exports every registry key before it touches anything. |
 
-> Some work isn't here: my M.Sc. thesis (in cooperation with Canatu), a 64-tap
-> FIR / 256-point FFT accelerator on Artix-7, 5G NR channel estimation carried
-> to FPGA through Catapult HLS, and a matched-filter/CFAR radar detector. Happy
-> to walk through any of it.
+> Some work isn't public: my M.Sc. thesis (in cooperation with Canatu) and a
+> block floating point IQ compressor in Vitis HLS — both sit in private repos
+> I'm glad to share on request. Not yet written up: a 64-tap FIR / 256-point FFT
+> accelerator on Artix-7, 5G NR channel estimation carried to FPGA through
+> Catapult HLS, and a matched-filter/CFAR radar detector. Happy to walk through
+> any of it.
 
 ---
 
